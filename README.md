@@ -1,11 +1,11 @@
-# 🐘 Programação em Banco de Dados com PostgreSQL
+# Programação em Banco de Dados com PostgreSQL
 
 > Repositório de estudos sobre programação server-side em PostgreSQL utilizando PL/pgSQL.  
 > Baseado na ementa: **Funções, Estruturas de Controle, Procedures, Cursores, Gatilhos e Tratamento de Erros.**
 
 ---
 
-## 📚 Índice
+## Índice
 
 1. [Introdução](#1-introdução)
 2. [Funções (Functions)](#2-funções-functions)
